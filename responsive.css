@@ -1,0 +1,9 @@
+@media (max-width: 900px) {
+  .list { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .list, .fields { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  h1 { font-size: 1.3rem; }
+  nav button { padding: 6px; }
+}
